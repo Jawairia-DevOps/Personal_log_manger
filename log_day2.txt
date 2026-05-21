@@ -1,0 +1,2 @@
+Practice more and also learned grep and sort 
+wc -l # number of lines in a file
